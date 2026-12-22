@@ -30,7 +30,6 @@ No manual setup script is needed. [`.agents/environment.json`](.agents/environme
 
 Do this once so `typeDiagram` appears in the Codex mobile app and web composer.
 
-1. Open https://chatgpt.com/codex/settings/environments and click **Create environment**.
-2. **Name:** `typeDiagram`. **Repository:** `Nimblesite/typeDiagram`.
-3. **Setup script** (and **Maintenance script**, if shown): `bash .devcontainer/setup.sh`.
-4. **Agent internet access:** enable **Unrestricted / Full** access, then save/publish the environment.
+1. Open https://chatgpt.com/codex, click **Work in** > **Cloud** > **Create environment** > **Get started**.
+2. Select `Nimblesite/typeDiagram` and configure setup to run `bash .devcontainer/setup.sh`.
+3. Enable **Unrestricted** internet access, then click **Publish**.
