@@ -3,10 +3,15 @@
   "name": "typeDiagram (Node.js + Rust)",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:1-22",
   "features": {
-    "ghcr.io/devcontainers/features/rust:1": {}
+    "ghcr.io/devcontainers/features/rust:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
   },
   "remoteUser": "vscode",
-  "postCreateCommand": "make setup",
+  "mounts": ["source=claude-code-config-${devcontainerId},target=/home/vscode/.claude,type=volume"],
+  "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/home/vscode/.claude"
+  },
+  "postCreateCommand": "sudo chown vscode: /home/vscode/.claude && bash .devcontainer/setup.sh",
   "customizations": {
     "vscode": {
       "extensions": [
